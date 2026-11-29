@@ -1,8 +1,25 @@
 {
-  "versione": "9.0",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.0/Quadra-Setup-9.0.exe",
-  "sha256": "946a842ad7d1e5e90bef0705484b1fa9e2343cf741cfbdb7140fffff4dd44ac0",
+  "versione": "9.0.1",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.0.1/Quadra-Setup-9.0.1.exe",
+  "sha256": "00f2179dab79586b3c59a1fa5ffe3abe137d444280fe15717d2998ca04da2e0a",
   "novita": [
+    {
+      "versione": "9.0.1",
+      "data": "2026-11-29",
+      "titolo": "Crea l'accesso di un collaboratore dalla sua scheda, con i permessi già pronti",
+      "riassunto": [
+        "Nella scheda di un collaboratore o dipendente: «🔑 Crea il suo accesso e i permessi»",
+        "L'utente nasce collegato alla persona e si aprono subito i suoi permessi, con un profilo già proposto (es. Segreteria medico)"
+      ],
+      "voci": [
+        "Persone › Collaboratori e dipendenti › scheda della persona: nuovo riquadro «Accesso a QuadraGest». Se non ha un utente, «Crea il suo accesso e i permessi» chiede solo nome utente (già proposto, es. marta.proietti), password e che lavoro fa",
+        "Per chi lavora in ufficio si apre la pagina dei permessi con il profilo adatto già compilato (segreteria, reception, meccanico, agente…): controlli e premi «Salva i permessi»",
+        "Se ha già un utente, dalla scheda apri direttamente i suoi permessi o «👁 Vedi come la vede»",
+        "Permessi degli utenti: nuovo tasto «＋ Nuovo utente»",
+        "Se la persona è un medico o un'operatrice in agenda, l'utente nasce collegato anche lì: «solo i suoi pazienti» o «solo le sue clienti» funziona subito, con il profilo Medico o Operatrice già proposto",
+        "Utenti e rete: nuovo tasto «Crea e scegli i permessi» (e «Salva e vai ai permessi»)"
+      ]
+    },
     {
       "versione": "9.0",
       "data": "2026-11-29",
@@ -176,28 +193,6 @@
         "Il cruscotto si esporta in PDF ed Excel (riepilogo, mesi e clienti su fogli separati) o si stampa.",
         "Tutti i report: elenco per area (vendite, incassi, costi, interventi, commesse, persone, magazzino, cassa, il tuo settore) con ricerca; si vedono solo quelli dei moduli attivi. Con la stellina un report va tra i preferiti, che compaiono anche in cima al cruscotto.",
         "Fatture e documenti (il report di prima): nelle viste per cliente, articolo, aliquota IVA e mese c'è «Confronta con: stesso periodo dell'anno prima», con le colonne Anno prima e Variazione anche in PDF ed Excel. Compaiono pure i clienti e gli articoli che c'erano solo l'anno prima."
-      ]
-    },
-    {
-      "versione": "8.2",
-      "data": "2026-11-23",
-      "titolo": "Cassa da negozio, emulatore del registratore e codici a barre",
-      "riassunto": [
-        "Nuova cassa a schermo intero con tasti grandi, lettore di codici a barre sempre in ascolto, resto da dare e conti sospesi",
-        "Impostazioni › Cassa e registratore: registratori (con ricerca nella rete), tasti, pagamenti, scontrino, fondo cassa e chiusure",
-        "Emulatore: con il registratore di prova vedi lo scontrino a video e lo salvi in PDF; codice a barre negli articoli e nei modelli Excel"
-      ],
-      "voci": [
-        "Vendite › 🛒 Cassa: categorie e tasti grandi per il touch, ricerca, scanner sempre in ascolto (codice a barre, QR della gift card, tessera sanitaria della cliente).",
-        "Pagamento con tastiera a schermo e banconote rapide, resto da dare in grande, carta, misto (parte carta, parte contanti), gift card, punti, codice fiscale sullo scontrino, fattura.",
-        "Conti sospesi, sconti sulla riga o sul conto, reparti liberi 22/10/4%, vendita di gift card.",
-        "Chiusura di cassa: conteggio di banconote e monete, quadratura con il fondo cassa e differenza, fondo per il giorno dopo, chiusura Z sul registratore e registro delle chiusure.",
-        "Impostazioni › Cassa e registratore con sei schede. La ricerca nella rete trova gli apparecchi che rispondono sulla porta 9100; la marca si sceglie tu.",
-        "Emulatore del registratore di prova: dopo la vendita il rotolo dello scontrino a video, da stampare o salvare in PDF con «Microsoft Print to PDF».",
-        "Gift card: con un registratore Epson, dopo lo scontrino esce il buono con il QR code (documento non fiscale).",
-        "Codice a barre negli articoli (si legge con lo scanner direttamente nella casella), nei modelli Excel e CSV di importazione e nell'esportazione.",
-        "Centro estetico: pacchetti composti da più trattamenti anche di categorie diverse, con le sedute contate per trattamento; «✏️ rinomina» per le categorie del listino.",
-        "Nuova guida PDF «Centro estetico: configurazione e manuale operativo»; manuale aggiornato con il capitolo «Cassa e registratore»."
       ]
     }
   ],
