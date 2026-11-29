@@ -1,20 +1,43 @@
 {
-  "versione": "8.8",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.8/Quadra-Setup-8.8.exe",
-  "sha256": "3523f809192e3654c55fffe67bcf532f35759932f4d8c6677f99afadbd16364d",
+  "versione": "8.8.1",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.8.1/Quadra-Setup-8.8.1.exe",
+  "sha256": "49c6810e0c5e80ec23d645e5ef509068dd9aa815a2c79a64f357c2d69c4aef32",
   "novita": [
+    {
+      "versione": "8.8.1",
+      "data": "2026-11-29",
+      "titolo": "Orari di lavoro in un posto solo, avviso al cliente quando sposti un appuntamento, permessi su annulli e costi",
+      "riassunto": [
+        "🕘 Orari di lavoro di tutte le persone in Persone › Orari di lavoro, letti da agende e foglio presenze; le assenze del centro nel calendario ferie e permessi",
+        "📣 Appuntamento spostato: il cliente riceve l'email da solo oppure lo trovi in «Clienti da avvisare» con il WhatsApp pronto e il link per confermare o disdire",
+        "🔐 Permessi nuovi: chi annulla scontrini e fa note di credito, chi vede costi e margini; 🖼️ l'icona sulla barra non sparisce più dopo il blocco dello schermo"
+      ],
+      "voci": [
+        "Collaboratori e dipendenti, Presenze (orari, ferie, permessi) e i permessi per utente estesi a tutti i tipi di lavoro sono ora davvero in ogni licenza e settore: non erano entrati nel pacchetto 8.8 pubblicato. Presenze non si compra più a parte.",
+        "Persone › Dipendenti (anche senza il modulo Collaboratori) con il campo Settore; con gli interventi attivi «Lavora come: Ufficio / segreteria» li tiene fuori dai tecnici.",
+        "Persone › Orari di lavoro: orario settimanale di ognuno con fino a due fasce al giorno e le ore della settimana; per le operatrici è lo stesso orario dell'agenda, per i medici si apre la loro scheda. Il foglio presenze usa questo orario per giorni lavorativi e straordinari.",
+        "Le assenze segnate in Operatrici del centro finiscono nel calendario ferie e permessi (approvate); quelle vecchie vengono spostate lì da sole.",
+        "Appuntamento spostato (altro giorno, ora, operatrice o medico, anche per un'assenza): email automatica al cliente se c'è l'indirizzo e la posta è impostata, altrimenti «Clienti da avvisare» (o «Pazienti») con WhatsApp in un clic, «Avvisato» e «Non serve». L'appuntamento torna prenotato fino alla conferma e il promemoria riparte.",
+        "Permessi per utente: nuove caselle «annulla scontrini e vendite, fa note di credito e annulla lavori» e «vede costi, margini e redditività» (report Costi, Redditività e Tecnici, schede economiche delle commesse, costo degli articoli).",
+        "Presentazioni più complete: fatture d'acquisto con la categoria di costo, contratti di lavoro (uno in scadenza), orari di lavoro e lavori periodici.",
+        "Windows: l'icona con il logo sulla barra delle applicazioni resta anche dopo il blocco e lo sblocco dello schermo."
+      ]
+    },
     {
       "versione": "8.8",
       "data": "2026-11-29",
-      "titolo": "Ferie e permessi in tutti i settori, permessi per utente, cerca disponibilità e macchinari",
+      "titolo": "Collaboratori, presenze e permessi per utente in tutti i settori, cerca disponibilità e macchinari",
       "riassunto": [
-        "📅 Ferie e permessi anche per operatrici, medici e meccanici: bloccano le agende e propongono chi può sostituire",
-        "🔐 Permessi per utente: chi vede cosa, solo i suoi dati o la sua sede, profili pronti e «Vedi come la vede»",
+        "👥 Collaboratori e presenze (orari, ferie, permessi) compresi in ogni licenza e settore: le assenze bloccano le agende e propongono chi può sostituire",
+        "🔐 Permessi per utente per tutti i tipi di lavoro: chi vede cosa, solo i suoi dati o la sua sede, profili pronti e «Vedi come la vede»",
         "🔎 Cerca disponibilità nello studio medico e nel centro estetico; 🛠️ macchinari con scadenze e fermi; 🎨 un colore per settore"
       ],
       "voci": [
+        "Collaboratori e dipendenti e Presenze (entrata/uscita, ferie, permessi, malattia, note spese) sono compresi in tutte le licenze e in tutti i settori, anche in quelle già attive.",
         "Calendario ferie e permessi di tutte le persone, diviso per settore; permessi anche a ore. Le assenze approvate bloccano agenda del centro, dello studio, officina, interventi e prenotazione online.",
+        "Segretarie e altri dipendenti: Persone › Dipendenti (anche senza il modulo Collaboratori) con il campo Settore; con gli interventi attivi «Lavora come: Ufficio / segreteria» li tiene fuori dai tecnici.",
         "Approvando un'assenza con appuntamenti: chi è libero e fa lo stesso lavoro (un tocco per spostare) oppure tre altre date da mandare al cliente con WhatsApp.",
+        "Permessi estesi a interventi (solo i suoi), contratti e mezzi, commesse, officina (solo i suoi lavori), agenzia (solo le sue visite, provvigioni, antiriciclaggio), magazzino e furgoni, collaboratori. Nuovi profili: Ufficio interventi, Caposquadra, Agente immobiliare, Segreteria agenzia, Magazziniere, Commessa del negozio.",
         "Permessi degli utenti (Utenti e rete): Niente / Vede / Modifica per ogni parte, solo i suoi dati o solo la sua sede, foto, esportazioni e sconti oltre il limite con PIN dell'amministratore. Profili pronti e salvati, registro delle modifiche, «Vedi come la vede».",
         "Studio medico: Cerca disponibilità per una o più prestazioni o un pacchetto, con medico abilitato, stanza e macchinari liberi insieme e «Perché non prima?». Risorse per prestazione, pacchetti, agenda per sede, condivisione della cartella con un collega.",
         "Centro estetico: Cerca disponibilità per uno o due trattamenti di seguito, anche con due operatrici.",
@@ -177,19 +200,6 @@
         "Avvisi nella Home per i contratti in scadenza o scaduti. A contratto scaduto il collaboratore non si può assegnare agli interventi e non entra dal telefono (si può spegnere nella sua scheda).",
         "Collaboratori a chiamata: sull'intervento i dati da comunicare all'Ispettorato del lavoro e il tasto «Comunicazione fatta»; promemoria nella Home per i prossimi 7 giorni.",
         "Elenco collaboratori con contratto, scadenza e filtri In scadenza, A chiamata, Scaduti."
-      ]
-    },
-    {
-      "versione": "7.9",
-      "data": "2026-11-21",
-      "titolo": "Interventi che si ripetono ogni settimana",
-      "riassunto": [
-        "Nell'intervento, «Si ripete» ha anche Ogni settimana e Ogni 2 settimane"
-      ],
-      "voci": [
-        "Quando chiudi l'intervento (dall'ufficio, dal telefono del tecnico o fatturandolo) QuadraGest mette in calendario il prossimo: stesso giorno della settimana, stessa ora, stessi tecnici. Lo vedono anche il telefono e i calendari Google e iPhone.",
-        "Sotto la scelta compare il giorno e la data del prossimo intervento.",
-        "Se chiudi in ritardo un intervento settimanale, il prossimo va alla prima data da oggi in poi e non finisce nel passato."
       ]
     }
   ],
