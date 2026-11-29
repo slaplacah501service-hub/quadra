@@ -1,8 +1,28 @@
 {
-  "versione": "8.7",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.7/Quadra-Setup-8.7.exe",
-  "sha256": "2b4721a92538646b1e37d971b3f15574371b58c6fa29616037afb67093ba4c56",
+  "versione": "8.8",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.8/Quadra-Setup-8.8.exe",
+  "sha256": "3523f809192e3654c55fffe67bcf532f35759932f4d8c6677f99afadbd16364d",
   "novita": [
+    {
+      "versione": "8.8",
+      "data": "2026-11-29",
+      "titolo": "Ferie e permessi in tutti i settori, permessi per utente, cerca disponibilità e macchinari",
+      "riassunto": [
+        "📅 Ferie e permessi anche per operatrici, medici e meccanici: bloccano le agende e propongono chi può sostituire",
+        "🔐 Permessi per utente: chi vede cosa, solo i suoi dati o la sua sede, profili pronti e «Vedi come la vede»",
+        "🔎 Cerca disponibilità nello studio medico e nel centro estetico; 🛠️ macchinari con scadenze e fermi; 🎨 un colore per settore"
+      ],
+      "voci": [
+        "Calendario ferie e permessi di tutte le persone, diviso per settore; permessi anche a ore. Le assenze approvate bloccano agenda del centro, dello studio, officina, interventi e prenotazione online.",
+        "Approvando un'assenza con appuntamenti: chi è libero e fa lo stesso lavoro (un tocco per spostare) oppure tre altre date da mandare al cliente con WhatsApp.",
+        "Permessi degli utenti (Utenti e rete): Niente / Vede / Modifica per ogni parte, solo i suoi dati o solo la sua sede, foto, esportazioni e sconti oltre il limite con PIN dell'amministratore. Profili pronti e salvati, registro delle modifiche, «Vedi come la vede».",
+        "Studio medico: Cerca disponibilità per una o più prestazioni o un pacchetto, con medico abilitato, stanza e macchinari liberi insieme e «Perché non prima?». Risorse per prestazione, pacchetti, agenda per sede, condivisione della cartella con un collega.",
+        "Centro estetico: Cerca disponibilità per uno o due trattamenti di seguito, anche con due operatrici.",
+        "Macchinari per tutti i settori: dove sono (anche portatili), scadenze con avviso un mese prima e scadenza successiva automatica, fermi che tolgono la macchina dalle agende e mostrano gli appuntamenti da spostare.",
+        "Personalizza: un colore per ogni settore, il colore del settore principale o un colore unico. Chi aveva già scelto un colore lo ritrova uguale.",
+        "Sistema TS: dal 2026 l'invio delle spese sanitarie è annuale (entro fine gennaio); avvisi e pagina aggiornati."
+      ]
+    },
     {
       "versione": "8.7",
       "data": "2026-11-24",
@@ -170,17 +190,6 @@
         "Quando chiudi l'intervento (dall'ufficio, dal telefono del tecnico o fatturandolo) QuadraGest mette in calendario il prossimo: stesso giorno della settimana, stessa ora, stessi tecnici. Lo vedono anche il telefono e i calendari Google e iPhone.",
         "Sotto la scelta compare il giorno e la data del prossimo intervento.",
         "Se chiudi in ritardo un intervento settimanale, il prossimo va alla prima data da oggi in poi e non finisce nel passato."
-      ]
-    },
-    {
-      "versione": "7.8.1",
-      "data": "2026-11-19",
-      "titolo": "Contratto di licenza aggiornato",
-      "riassunto": [
-        "Il contratto mostrato durante l'installazione ora parla di QuadraGest, licenza annuale e prova gratuita di 7 giorni"
-      ],
-      "voci": [
-        "Nessun cambiamento nel funzionamento del programma: si aggiorna solo il testo del contratto di licenza che si accetta installando QuadraGest su un PC nuovo."
       ]
     }
   ],
