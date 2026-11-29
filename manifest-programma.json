@@ -1,8 +1,26 @@
 {
-  "versione": "8.8.1",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.8.1/Quadra-Setup-8.8.1.exe",
-  "sha256": "49c6810e0c5e80ec23d645e5ef509068dd9aa815a2c79a64f357c2d69c4aef32",
+  "versione": "8.9",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.9/Quadra-Setup-8.9.exe",
+  "sha256": "bcb8ef7603ecf00b5b1834f7f5d555441f4d469fc25c0a8e35e64c3337cfb41e",
   "novita": [
+    {
+      "versione": "8.9",
+      "data": "2026-11-29",
+      "titolo": "✏️ e ＋ vicino ai campi: correggi o aggiungi clienti, articoli e le altre schede senza lasciare il documento",
+      "riassunto": [
+        "✏️ apre la scheda scelta e ＋ ne crea una nuova in una finestra sopra il documento: «Salva e torna al documento» e il campo si aggiorna da solo",
+        "Su clienti, pazienti, fornitori, articoli (anche nelle righe), collaboratori, mezzi, commesse, contratti, immobili, medici, sedi, operatrici, trattamenti e macchinari",
+        "⚠️ In fattura l'avviso dice cosa manca al cliente per la fattura elettronica, con ✏️ Completa la scheda"
+      ],
+      "voci": [
+        "Accanto a ogni campo che sceglie un'anagrafica: ✏️ (modifica quella scelta) e ＋ (nuova). La scheda si apre sopra il documento, senza cambiare pagina né scheda; quello che avevi già scritto resta.",
+        "Fatture, preventivi, DDT e ordini: cliente e articolo di ogni riga. Correggendo un articolo dalla riga, descrizione e prezzo si aggiornano.",
+        "Interventi (cliente, committente, mezzo, commessa, contratto), contratti di manutenzione, mezzi, commesse, magazzino (movimenti, ordini e bolle dei fornitori), fatture ricevute (commessa e cliente della spesa).",
+        "Centro estetico (cliente, trattamento, operatrice, macchinario), studio medico (paziente, medico, sede), officina (cliente nell'accettazione e nel veicolo), agenzia (clienti, proprietario, immobile).",
+        "In fattura: avviso con i dati che mancano al cliente (indirizzo, CAP, comune, partita IVA o codice fiscale, codice destinatario o PEC) e ✏️ Completa la scheda.",
+        "I tasti compaiono solo a chi può modificare quelle schede secondo i permessi."
+      ]
+    },
     {
       "versione": "8.8.1",
       "data": "2026-11-29",
@@ -182,24 +200,6 @@
         "Impostazioni › Registratore di cassa: indirizzo IP e porta, protocollo Epson o XON/XOFF, reparti IVA e tipi di pagamento, apertura del cassetto, chiusura giornaliera, lettura e stato. C'è anche un registratore «di prova» per imparare senza stampare nulla.",
         "Officina: tasto «Stampa lo scontrino e consegna» sulla scheda del lavoro.",
         "Presentazione: nuovo settore «Centro estetico» con un centro di Roma, clienti, appuntamenti, pacchetti e incassi già pronti."
-      ]
-    },
-    {
-      "versione": "8.0",
-      "data": "2026-11-21",
-      "titolo": "Interventi ripetuti subito in calendario e contratti dei collaboratori",
-      "riassunto": [
-        "Gli interventi che si ripetono possono andare subito in calendario: le prossime N volte o fino a una data",
-        "Contratto di lavoro dei collaboratori: scadenze, proroghe, rinnovi, storico e PDF, con avvisi nella Home",
-        "Contratti a chiamata: promemoria della comunicazione con i dati pronti da copiare"
-      ],
-      "voci": [
-        "Nell'intervento, sotto «Si ripete», la casella «Metti subito in calendario anche i prossimi»: sempre le prossime N volte (si allunga da solo) oppure fino a una data. Li vedono subito il calendario, i tecnici sul telefono e i calendari Google e iPhone; nel calendario hanno il simbolo ↻.",
-        "Modificando un intervento della serie scegli «Solo questo» (es. un giorno spostato per ferie) oppure «Questo e i successivi». Anche Elimina chiede se togliere solo questo o anche i successivi.",
-        "Scheda del collaboratore › Contratto di lavoro (solo amministratore): tipo, date, part-time e ore (usate dalle Presenze), contratto collettivo, causale, PDF firmati, storico. Tasti Proroga, Rinnova o cambia e Termina, con il conteggio dei mesi e delle proroghe del tempo determinato.",
-        "Avvisi nella Home per i contratti in scadenza o scaduti. A contratto scaduto il collaboratore non si può assegnare agli interventi e non entra dal telefono (si può spegnere nella sua scheda).",
-        "Collaboratori a chiamata: sull'intervento i dati da comunicare all'Ispettorato del lavoro e il tasto «Comunicazione fatta»; promemoria nella Home per i prossimi 7 giorni.",
-        "Elenco collaboratori con contratto, scadenza e filtri In scadenza, A chiamata, Scaduti."
       ]
     }
   ],
