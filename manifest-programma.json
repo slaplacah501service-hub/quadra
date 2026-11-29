@@ -1,8 +1,27 @@
 {
-  "versione": "8.9",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v8.9/Quadra-Setup-8.9.exe",
-  "sha256": "bcb8ef7603ecf00b5b1834f7f5d555441f4d469fc25c0a8e35e64c3337cfb41e",
+  "versione": "9.0",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.0/Quadra-Setup-9.0.exe",
+  "sha256": "946a842ad7d1e5e90bef0705484b1fa9e2343cf741cfbdb7140fffff4dd44ac0",
   "novita": [
+    {
+      "versione": "9.0",
+      "data": "2026-11-29",
+      "titolo": "Importa ed esporta in Excel anche i dati dei settori, e prepara i file per il commercialista",
+      "riassunto": [
+        "Da Excel o CSV: pazienti, clienti del centro estetico con pacchetti e gift card, veicoli con scadenze, immobili e richieste, contratti, impianti e mezzi",
+        "Per il commercialista: registro IVA vendite e acquisti, scadenzario, corrispettivi della cassa e spese dei mezzi",
+        "Per ogni importazione puoi scaricare il modello Excel o CSV; i dati sanitari entrano o escono solo con spunta e permesso"
+      ],
+      "voci": [
+        "Importa da Excel: nuove voci per studio medico (pazienti), centro estetico (clienti, pacchetti con sedute rimaste, gift card con credito), officina (veicoli con revisione e tagliando), agenzia (immobili e richieste), interventi (contratti, impianti con ultima manutenzione, mezzi con assicurazione, bollo, revisione e tagliando).",
+        "I clienti collegati vengono riconosciuti da partita IVA, codice fiscale, cellulare o nome; quelli che mancano vengono creati, oppure scegli di saltare la riga.",
+        "Per ogni voce: ⬇ Scarica il modello Excel e ⬇ Modello CSV.",
+        "Allergie, patologie e gli altri dati sanitari si importano solo con la spunta che conferma il permesso del medico o del titolare; nel modello sono in arancione. L'importazione viene registrata.",
+        "Esporta in Excel: registro IVA vendite e acquisti, scadenzario con giorni di ritardo, corrispettivi giorno per giorno e per aliquota, spese dei mezzi. Da Commercialista, «⬇ Prepara i file Excel» le spunta già.",
+        "I dati sanitari si esportano solo con spunta, password e permesso (amministratore o medico con tutte le cartelle): file «RISERVATO» e registro degli accessi. Nella scheda del paziente: ⬇ Esporta i suoi dati.",
+        "Anche l'annullamento dell'ultima importazione funziona per le nuove voci."
+      ]
+    },
     {
       "versione": "8.9",
       "data": "2026-11-29",
@@ -179,27 +198,6 @@
         "Codice a barre negli articoli (si legge con lo scanner direttamente nella casella), nei modelli Excel e CSV di importazione e nell'esportazione.",
         "Centro estetico: pacchetti composti da più trattamenti anche di categorie diverse, con le sedute contate per trattamento; «✏️ rinomina» per le categorie del listino.",
         "Nuova guida PDF «Centro estetico: configurazione e manuale operativo»; manuale aggiornato con il capitolo «Cassa e registratore»."
-      ]
-    },
-    {
-      "versione": "8.1",
-      "data": "2026-11-22",
-      "titolo": "Centro estetico e collegamento al registratore di cassa",
-      "riassunto": [
-        "Nuovo modulo Centro estetico: agenda per operatrice e cabina, scheda della cliente, cassa, pacchetti, gift card, punti e provvigioni",
-        "Prenotazione online per le clienti con QR code e codice via email, senza password",
-        "Scontrini stampati direttamente sul registratore telematico (Epson e protocollo XON/XOFF), anche dall'Officina"
-      ],
-      "voci": [
-        "Centro estetico › Agenda: giorno per operatrice o per cabina, colori per stato (prenotato, arrivata, in corso, fatto, non venuta), controllo di cabina e macchinario già occupati.",
-        "Scheda della cliente: fototipo, pelle, allergie, controindicazioni, farmaci, gravidanza; schede dei trattamenti con parametri e foto prima e dopo; consensi da firmare sul tablet o sul telefono (due modelli di partenza già pronti, da far controllare al consulente).",
-        "Cassa: trattamenti, prodotti, pacchetti e gift card nello stesso conto; pagamento con contanti, carta, gift card o punti; scontrino sul registratore oppure fattura. Annullando una vendita tornano gift card, punti, sedute dei pacchetti e magazzino.",
-        "Pacchetti a sedute, gift card con codice e stampa, raccolta punti, provvigioni del mese per operatrice, incassi del giorno con gli scontrini da ristampare o correggere.",
-        "Prenotazione online: la cliente apre il link o il QR code del centro, sceglie trattamento, operatrice e orario e conferma con un codice ricevuto via email. Le prenotazioni arrivano «da approvare» oppure confermate da sole; la cliente può disdire entro il tempo che scegli.",
-        "Telefono delle operatrici: scheda «💆 Giornata» con i propri appuntamenti, stato, scheda del trattamento e foto.",
-        "Impostazioni › Registratore di cassa: indirizzo IP e porta, protocollo Epson o XON/XOFF, reparti IVA e tipi di pagamento, apertura del cassetto, chiusura giornaliera, lettura e stato. C'è anche un registratore «di prova» per imparare senza stampare nulla.",
-        "Officina: tasto «Stampa lo scontrino e consegna» sulla scheda del lavoro.",
-        "Presentazione: nuovo settore «Centro estetico» con un centro di Roma, clienti, appuntamenti, pacchetti e incassi già pronti."
       ]
     }
   ],
