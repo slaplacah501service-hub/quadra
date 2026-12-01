@@ -1,8 +1,31 @@
 {
-  "versione": "9.1",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.1/Quadra-Setup-9.1.exe",
-  "sha256": "7b58f23afc75e57ebd5442739892fda0feaa7999d6bab3b80a5e05a8ff5f1a87",
+  "versione": "9.2",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.2/Quadra-Setup-9.2.exe",
+  "sha256": "2137633864ccb7a7cc537ee3350849e0b3b125a71bb816600dda705b56dc2267",
   "novita": [
+    {
+      "versione": "9.2",
+      "data": "2026-12-01",
+      "titolo": "Cantiere navale e posti barca: mappa dei pontili, ormeggi con listino e rate, barche, travel lift e colonnine",
+      "riassunto": [
+        "Nuovo modulo Posti barca: mappa dei pontili e del piazzale a secco con lo stato di ogni posto",
+        "Ormeggi a giorni, mesi, stagione o anno: QuadraGest propone i posti dove la barca entra e il prezzo dal listino",
+        "Barche dei clienti con misure, documenti, ore motore e scadenze; i lavori si fanno con l'Officina",
+        "Travel lift, letture delle colonnine e canoni da fatturare tutti insieme, anche con Mexal che fa le fatture"
+      ],
+      "voci": [
+        "Lavori › ⚓ Porto: Porto oggi con arrivi, partenze, travel lift, rate da incassare e scadenze delle barche",
+        "Mappa dei posti: pontili con i posti sopra e sotto il molo, piazzale a secco, colori per libero, annuale, stagionale, transito, prenotato, in lavorazione e fuori servizio; la data per vedere un altro giorno",
+        "Nuovo ormeggio: posti liberi dove la barca entra per lunghezza, larghezza e fondale, con il motivo dei posti scartati; prezzo dal listino per fascia di lunghezza con alta stagione, multiscafo e sconto fedeltà; pagamento in un'unica rata, in 2 rate o mensile",
+        "Ormeggio: sposta su un altro posto, arrivo e partenza (il transito si ricalcola sulle notti fatte), rinnovo con i prezzi nuovi, riepilogo da firmare",
+        "Barche: iscrizione, numero di scafo, motore e ore motore, assicurazione con scadenza, comandante e chiavi. In Officina il contatore delle barche è in ore motore",
+        "Lavori sulle barche: la bacheca dell'Officina con le sole barche. Travel lift con calendario della settimana e alaggio e varo addebitati alla scheda di lavoro",
+        "Letture delle colonnine dall'ufficio o dal telefono; Canoni e consumi prepara una fattura in bozza per cliente con rate e consumi",
+        "Collegamento Mexal: se le fatture le fa Mexal, i canoni partono come ordini cliente e QuadraGest ritrova numero della fattura e incasso",
+        "Telefono dell'ormeggiatore: arrivi e partenze, travel lift, cerca un posto libero per una barca, letture delle colonnine. Nuovo profilo di permessi «Ormeggiatore»",
+        "Modalità presentazione: nuova demo «Marina del Golfo» con pontili, barche, ormeggi, lavori in cantiere e travel lift"
+      ]
+    },
     {
       "versione": "9.1",
       "data": "2026-11-30",
@@ -176,24 +199,6 @@
         "Report › Invii automatici (amministratore): report, frequenza (settimana, mese, 3 mesi), giorno e ora, periodo appena finito o dall'inizio dell'anno, confronto, destinatari, PDF/Excel. «Mandalo per email» dentro un report tiene i filtri.",
         "L'email ha i numeri principali nel testo e il report in allegato; con «solo se c'è qualcosa da guardare» parte solo con un avviso (⚠ anche nell'oggetto).",
         "Parte dal PC principale con QuadraGest aperto; se era spento, parte alla riaccensione. Ultimo invio con l'esito, prossimo invio e «Prova ora» nell'elenco."
-      ]
-    },
-    {
-      "versione": "8.4",
-      "data": "2026-11-24",
-      "titolo": "Report: redditività per cliente, produttività dei tecnici e costi per categoria",
-      "riassunto": [
-        "Report › Redditività per cliente: ricavi meno materiale, acquisti collegati e ore × costo orario, con margine e ricavo per ora",
-        "Report › Tecnici: ore presenti e lavorate, utilizzo, interventi, richiamate e fatturato per ora, con il confronto",
-        "Fatture d'acquisto: categoria di costo e cliente per cui è stata fatta la spesa; nuovo report Costi per categoria e fornitore"
-      ],
-      "voci": [
-        "Redditività per cliente: per ogni cliente ricavi (fatture e scontrini, senza IVA) meno materiale al costo, fatture d'acquisto collegate al cliente o a una sua commessa e ore dei rapportini e dei cantieri × costo orario. Margine in euro e in %, ricavo per ora, clienti in perdita o sotto il 25% in evidenza, dettaglio con un clic, PDF ed Excel.",
-        "Produttività dei tecnici (modulo Interventi): presenza (modulo Presenze), ore su interventi e cantieri, utilizzo, numero e durata media degli interventi, richiamate (guasto dallo stesso cliente entro 30 giorni), fatturato diviso per le ore di ognuno, costo delle ore. Totali con il confronto con l'anno prima o il periodo precedente.",
-        "Fattura ricevuta › Per i report: categoria di costo (materiali, servizi, subappalti, carburante e veicoli, affitto e utenze, attrezzature, personale, altro), anche per tutte le fatture del fornitore, e cliente per cui è stata fatta la spesa.",
-        "Costi per categoria e fornitore: le fatture d'acquisto del periodo divise per categoria e per fornitore, con il confronto e le fatture ancora da classificare.",
-        "Costo orario delle persone: lo imposta l'amministratore dai report; è lo stesso del margine delle commesse.",
-        "Cruscotto: Costi apre i costi per categoria, Margine apre la redditività per cliente, il riquadro Interventi apre la produttività dei tecnici."
       ]
     }
   ],
