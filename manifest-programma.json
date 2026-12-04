@@ -1,8 +1,49 @@
 {
-  "versione": "9.2",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.2/Quadra-Setup-9.2.exe",
-  "sha256": "2137633864ccb7a7cc537ee3350849e0b3b125a71bb816600dda705b56dc2267",
+  "versione": "9.3",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.3/Quadra-Setup-9.3.exe",
+  "sha256": "e7e680d69571ba6d88bf26f1d3721cd915de57d5b5973093b99d2024890c0bf7",
   "novita": [
+    {
+      "versione": "9.3",
+      "data": "2026-12-04",
+      "titolo": "Porto: richieste, contratto firmato dal telefono, chi ha pagato sulla mappa e report del porto",
+      "riassunto": [
+        "Richieste di ormeggio e preventivo con posto e prezzo proposti e risposta su WhatsApp",
+        "Contratto di ormeggio firmato dal telefono del cliente o sul tablet, con il PDF firmato nell'ormeggio",
+        "Sulla mappa chi ha pagato e chi no, con l'incasso dal posto",
+        "Report del porto, vela/motore/multiscafo nel listino ed esportazioni in Excel e PDF"
+      ],
+      "voci": [
+        "Porto › 📥 Richieste: ogni richiesta (WhatsApp, email, telefono, sito, di persona) con barca, periodo, stato e cronologia del cliente; posti liberi adatti e prezzo dal listino; risposta pronta su WhatsApp o email; dalla richiesta si fa l'ormeggio, il preventivo o l'accettazione in cantiere; perse con il motivo, promemoria per richiamare",
+        "Contratto di ormeggio: link da firmare mandato su WhatsApp o email, oppure firma sul tablet; il cliente mette le spunte e firma con il dito; PDF firmato con nome, data, ora e indirizzo nell'ormeggio; clausole modificabili nel listino",
+        "Mappa dei posti: ✓ pagato o € da incassare su ogni posto, riepilogo, «Mostra solo da incassare» e «💶 Incassa» dal posto e dall'ormeggio",
+        "Barche vela, motore o gommone e multiscafo: aumento o sconto % nel listino, posti «Adatto a» e tipo di ormeggio, bandiera nella barca, nel contratto e nell'elenco per la Guardia di Finanza",
+        "Report › ⚓ Porto e cantiere: ricavi per voce con il confronto, occupazione per pontile, ricavo per metro, cantiere per tipo di lavoro e richieste; PDF, Excel e invio automatico",
+        "Esporta in Excel: gruppo Porto e cantiere (barche, ormeggi, posti, richieste, lavori, travel lift, letture); «⬇ Scarica la scheda» in PDF o Excel di barca, ormeggio e lavoro"
+      ]
+    },
+    {
+      "versione": "9.2.1",
+      "data": "2026-12-01",
+      "titolo": "Cantiere: l'accettazione e i lavori fatti per le barche, con alaggio, varo e sosta a secco",
+      "riassunto": [
+        "Nuovo modulo Cantiere: accettazione solo per le barche, separata dall'Officina di auto e moto",
+        "Dove sta la barca durante i lavori: in acqua, a secco con il posto libero proposto, o in capannone",
+        "Alaggio e varo in agenda del travel lift e nella scheda, sosta a secco nei canoni",
+        "Disegno dello scafo per i danni e lavori pronti da cantiere (carena, antivegetativa, anodi, tagliando…)"
+      ],
+      "voci": [
+        "Porto › 🛠 Cantiere: Cantiere oggi, Accetta una barca, Barche in cantiere, Scadenze e richiami, Ore dei tecnici e Impostazioni cantiere; schede numerate CN-",
+        "Accettazione: barca scelta dal porto o nuova, matricola, motore, ore motore, carburante, batterie e chiavi lasciate, salvati anche nella scheda della barca",
+        "Dove sta durante i lavori: in acqua al suo posto, a secco sul piazzale con i posti liberi adatti alla barca, oppure in capannone; sulla mappa il posto in acqua si vede «in lavorazione»",
+        "Alaggio e varo messi in agenda nel travel lift con il costo al metro nella scheda; sosta a secco nei canoni del porto. Al varo il travel lift è segnato fatto e la sosta si chiude",
+        "Danni visibili all'arrivo su un disegno dello scafo visto dall'alto e di fianco, per la carena",
+        "Lavori pronti da cantiere; la carena o l'antivegetativa rinnovano da sole la scadenza «Carena e antivegetativa» della barca",
+        "Tariffa oraria e IVA del cantiere separate da quelle dell'officina; profili di permessi Tecnico del cantiere e Capo cantiere",
+        "Telefono del tecnico: scheda 🛠 Cantiere con dove sta la barca, separata dall'Officina",
+        "Corretti: nella demo «Marina del Golfo» la tariffa oraria del cantiere era a zero e la riga del travel lift si leggeva «8,40 m × 8.4»"
+      ]
+    },
     {
       "versione": "9.2",
       "data": "2026-12-01",
@@ -161,44 +202,6 @@
         "Invia PDF con WhatsApp e Quota interventi: nuova casella «Numero WhatsApp» (già compilata con il cellulare del cliente). «Copia e apri WhatsApp» apre direttamente quella chat, anche se il numero non è in rubrica: premi Ctrl+V e Invia.",
         "Telefono del tecnico, rapportino: «💬 Apri la chat» con il numero del cliente prima di «Invia con WhatsApp», così la chat compare tra le recenti anche se il cliente non è in rubrica.",
         "I link WhatsApp dei promemoria aperti dalla finestra di QuadraGest vanno direttamente nell'app WhatsApp del PC. I numeri senza prefisso diventano +39 (anche i fissi)."
-      ]
-    },
-    {
-      "versione": "8.6",
-      "data": "2026-11-24",
-      "titolo": "Fatture più sicure: numeri controllati, XML senza scarti, ritenuta, cassa e PA",
-      "riassunto": [
-        "🔢 Numeri delle fatture controllati: niente doppioni, date fuori ordine o bozze vuote che rubano un numero",
-        "✅ XML che lo SdI non scarta: apostrofi curvi, €, emoji e testi lunghi sistemati da soli; cliente estero privato; provincia e CAP",
-        "🏛 Fatture alla PA con ordine, CIG e CUP; nota di credito collegata; ritenuta d'acconto e cassa previdenziale",
-        "💾 Stato del backup in Home e avviso se un backup non riesce; PDF che si aprono anche con le lettere accentate"
-      ],
-      "voci": [
-        "I PDF (rapportini, schede immobile, referti, contratti…) di clienti con lettere accentate o apostrofi, come «Caffè Nicolò», ora si aprono anche dal telefono, dagli altri PC, dal Mac e da Internet.",
-        "Sul telefono del tecnico, se qualcosa non va compare un messaggio chiaro invece di tornare all'agenda senza dire niente.",
-        "«Nuova fattura» aperta e lasciata vuota non lascia più una bozza con il numero: la volta dopo si riusa. Prima di emettere QuadraGest blocca i numeri già usati e le date fuori ordine, e avvisa dei numeri saltati e delle bozze con numero più basso. Una bozza spostata nell'anno nuovo prende il numero del nuovo anno.",
-        "Nell'XML i caratteri che lo SdI rifiuta (’ “ ” – € emoji) vengono sostituiti e i testi troppo lunghi accorciati. Cliente estero senza partita IVA con il codice convenzionale. Provincia e CAP controllati: «Roma» nella scheda diventa RM.",
-        "Nuovo riquadro nella fattura: ordine/contratto/convenzione con CIG e CUP per la PA, fattura collegata per le note di credito, ritenuta d'acconto (RT01/RT02, causale 770) e cassa previdenziale (rivalsa INPS 4%, Inarcassa, ENPAM…), nel PDF e nell'XML. Valori proposti da Impostazioni › La mia azienda.",
-        "Altro ▾ › Crea nota di credito su una fattura emessa. Dichiarazione d'intento nella scheda cliente, messa nell'XML delle fatture art. 8 c.1 lett. c.",
-        "Il bollo virtuale da 2 € si mette da solo quando serve. Prezzi scritti come «1.250» o «€ 80» letti giusti e riscritti all'italiana.",
-        "«XML FatturaPA» su una bozza ora chiede conferma prima di emetterla. Nella procedura iniziale una partita IVA sbagliata non si salva più.",
-        "In Home lo stato del backup (verde, giallo se è sullo stesso disco, rosso se l'ultimo non è riuscito) e un avviso quando un backup automatico non va a buon fine."
-      ]
-    },
-    {
-      "versione": "8.5",
-      "data": "2026-11-24",
-      "titolo": "Report salvati e report che arrivano da soli per email",
-      "riassunto": [
-        "💾 Salva questo report: un report con periodo e filtri, da ritrovare con un clic in Tutti i report e nel cruscotto",
-        "✉ Invii automatici: un report arriva da solo per email ogni settimana, mese o trimestre, in PDF o Excel",
-        "Volendo parte solo se c'è qualcosa da guardare: scaduto, clienti in perdita, richiamate, costi da classificare"
-      ],
-      "voci": [
-        "In ogni report (cruscotto, redditività, tecnici, costi, fatture e documenti) il tasto «💾 Salva questo report» tiene periodo, confronto e filtri con un nome. I report salvati sono in Tutti i report e in cima al cruscotto; ogni utente ha i suoi.",
-        "Report › Invii automatici (amministratore): report, frequenza (settimana, mese, 3 mesi), giorno e ora, periodo appena finito o dall'inizio dell'anno, confronto, destinatari, PDF/Excel. «Mandalo per email» dentro un report tiene i filtri.",
-        "L'email ha i numeri principali nel testo e il report in allegato; con «solo se c'è qualcosa da guardare» parte solo con un avviso (⚠ anche nell'oggetto).",
-        "Parte dal PC principale con QuadraGest aperto; se era spento, parte alla riaccensione. Ultimo invio con l'esito, prossimo invio e «Prova ora» nell'elenco."
       ]
     }
   ],
