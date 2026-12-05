@@ -1,8 +1,24 @@
 {
-  "versione": "9.4",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.4/Quadra-Setup-9.4.exe",
-  "sha256": "e3ee1b202f6955b0054a1a9f9cf898c185fe78b41c8b8b4978e091382936a8ef",
+  "versione": "9.4.1",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.4.1/Quadra-Setup-9.4.1.exe",
+  "sha256": "4b5bc9185ade6adfeb0adc97bc486e9753a13e321b54a0e73b07d518588104a9",
   "novita": [
+    {
+      "versione": "9.4.1",
+      "data": "2026-12-04",
+      "titolo": "Home: i numeri dell'azienda solo a chi ha il permesso, per gli altri «La mia giornata»",
+      "riassunto": [
+        "Fatturato, incassi, scaduto, da pagare e grafico Andamento solo all'amministratore e a chi ha il nuovo permesso",
+        "Per gli altri utenti la Home diventa «La mia giornata» con il lavoro di oggi e le cose da fare"
+      ],
+      "voci": [
+        "Nuovo permesso «Vede i numeri dell'azienda» in Utenti e rete › Permessi (caselle «In più»): chi ce l'ha vede la Home completa, come l'amministratore",
+        "Home «La mia giornata» per chi non è amministratore: appuntamenti, visite o interventi di oggi delle parti che vede (solo i suoi se ha «solo i suoi»), conteggi senza importi, colonna Da fare, coda del salone, pulsanti rapidi solo per quello che può fare, avvisi filtrati",
+        "Il grafico Andamento non risponde a chi non ha il permesso",
+        "Chi non è amministratore e oggi vedeva le cifre non le vede più finché l'amministratore non gli accende il permesso",
+        "Manuale: capitolo 3 «La Home di chi non è amministratore»"
+      ]
+    },
     {
       "versione": "9.4",
       "data": "2026-12-04",
@@ -185,29 +201,6 @@
         "Permessi per utente: nuove caselle «annulla scontrini e vendite, fa note di credito e annulla lavori» e «vede costi, margini e redditività» (report Costi, Redditività e Tecnici, schede economiche delle commesse, costo degli articoli).",
         "Presentazioni più complete: fatture d'acquisto con la categoria di costo, contratti di lavoro (uno in scadenza), orari di lavoro e lavori periodici.",
         "Windows: l'icona con il logo sulla barra delle applicazioni resta anche dopo il blocco e lo sblocco dello schermo."
-      ]
-    },
-    {
-      "versione": "8.8",
-      "data": "2026-11-29",
-      "titolo": "Collaboratori, presenze e permessi per utente in tutti i settori, cerca disponibilità e macchinari",
-      "riassunto": [
-        "👥 Collaboratori e presenze (orari, ferie, permessi) compresi in ogni licenza e settore: le assenze bloccano le agende e propongono chi può sostituire",
-        "🔐 Permessi per utente per tutti i tipi di lavoro: chi vede cosa, solo i suoi dati o la sua sede, profili pronti e «Vedi come la vede»",
-        "🔎 Cerca disponibilità nello studio medico e nel centro estetico; 🛠️ macchinari con scadenze e fermi; 🎨 un colore per settore"
-      ],
-      "voci": [
-        "Collaboratori e dipendenti e Presenze (entrata/uscita, ferie, permessi, malattia, note spese) sono compresi in tutte le licenze e in tutti i settori, anche in quelle già attive.",
-        "Calendario ferie e permessi di tutte le persone, diviso per settore; permessi anche a ore. Le assenze approvate bloccano agenda del centro, dello studio, officina, interventi e prenotazione online.",
-        "Segretarie e altri dipendenti: Persone › Dipendenti (anche senza il modulo Collaboratori) con il campo Settore; con gli interventi attivi «Lavora come: Ufficio / segreteria» li tiene fuori dai tecnici.",
-        "Approvando un'assenza con appuntamenti: chi è libero e fa lo stesso lavoro (un tocco per spostare) oppure tre altre date da mandare al cliente con WhatsApp.",
-        "Permessi estesi a interventi (solo i suoi), contratti e mezzi, commesse, officina (solo i suoi lavori), agenzia (solo le sue visite, provvigioni, antiriciclaggio), magazzino e furgoni, collaboratori. Nuovi profili: Ufficio interventi, Caposquadra, Agente immobiliare, Segreteria agenzia, Magazziniere, Commessa del negozio.",
-        "Permessi degli utenti (Utenti e rete): Niente / Vede / Modifica per ogni parte, solo i suoi dati o solo la sua sede, foto, esportazioni e sconti oltre il limite con PIN dell'amministratore. Profili pronti e salvati, registro delle modifiche, «Vedi come la vede».",
-        "Studio medico: Cerca disponibilità per una o più prestazioni o un pacchetto, con medico abilitato, stanza e macchinari liberi insieme e «Perché non prima?». Risorse per prestazione, pacchetti, agenda per sede, condivisione della cartella con un collega.",
-        "Centro estetico: Cerca disponibilità per uno o due trattamenti di seguito, anche con due operatrici.",
-        "Macchinari per tutti i settori: dove sono (anche portatili), scadenze con avviso un mese prima e scadenza successiva automatica, fermi che tolgono la macchina dalle agende e mostrano gli appuntamenti da spostare.",
-        "Personalizza: un colore per ogni settore, il colore del settore principale o un colore unico. Chi aveva già scelto un colore lo ritrova uguale.",
-        "Sistema TS: dal 2026 l'invio delle spese sanitarie è annuale (entro fine gennaio); avvisi e pagina aggiornati."
       ]
     }
   ],
