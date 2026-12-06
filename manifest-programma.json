@@ -1,8 +1,39 @@
 {
-  "versione": "9.4.1",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.4.1/Quadra-Setup-9.4.1.exe",
-  "sha256": "4b5bc9185ade6adfeb0adc97bc486e9753a13e321b54a0e73b07d518588104a9",
+  "versione": "9.4.2",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.4.2/Quadra-Setup-9.4.2.exe",
+  "sha256": "7ad7647e091544563eace2a483fda6735d5d5f36c8d2b7f2f1a85060f1471442",
   "novita": [
+    {
+      "versione": "9.4.2",
+      "data": "2026-12-05",
+      "titolo": "Il numero della fattura arriva con «Emetti», e tante correzioni dal controllo generale",
+      "riassunto": [
+        "Le fatture in bozza non hanno numero: lo prendono solo quando premi «Emetti», così niente buchi né bozze che bloccano i numeri",
+        "Nelle presentazioni tutte le fatture emesse creano l'XML",
+        "Home più ordinata: un solo riquadro «Da fare»; pagine d'ufficio leggibili anche dal telefono",
+        "Corretti lo sconto con PIN nella cassa del Centro estetico e del Salone, la durata nello Studio medico e la scelta del gestore PEC"
+      ],
+      "voci": [
+        "Nuova fattura, Duplica, fatture da interventi, officina, cassa del Centro estetico, porto, studio medico, SAL, provvigioni, tranche e anticipi: nascono in bozza senza numero; il campo Numero dice «arriva con «Emetti»» e il PDF di prova porta la scritta BOZZA",
+        "All'emissione (Emetti, invio per email, invio allo SdI, Emetti e scarica l'XML) la fattura prende il primo numero libero dell'anno. La data è quella del giorno, oppure quella che hai scelto tu se non viene prima dell'ultima fattura emessa",
+        "All'aggiornamento le bozze numerate mai emesse né inviate perdono il numero (il numeratore torna indietro se era l'ultimo)",
+        "Una fattura di saldo che toglie un acconto ancora in bozza non si emette finché l'acconto non è emesso; quando l'acconto prende il numero, la riga «A detrarre acconto fattura n. … del …» si compila da sola",
+        "«Nuova fattura» premuta due volte non crea più due bozze: riusa quella vuota appena aperta (anche preventivi, DDT e ordini)",
+        "Riscaricare l'XML di una fattura già emessa non dipende più dai numeri o dalle date delle altre fatture",
+        "Fattura sanitaria a un privato o azienda senza partita IVA: chiedendo l'XML il programma spiega subito che la fattura va solo in PDF",
+        "Messaggi sull'ordine di numeri e date più chiari: dicono quale fattura c'è prima o dopo e che data mettere",
+        "In fondo alla fattura i tre tasti del PDF diventano uno solo «PDF ▾» (Anteprima, Salva con nome, Salva nella cartella); tolto «Calcola bollo», il bollo lo mette già da solo al salvataggio",
+        "Home: avvisi da fare in un unico riquadro «Da fare», una riga per avviso; le chiamate della stessa persona su una riga sola; gli errori restano a parte in rosso",
+        "Grafico Andamento: la serie «Da incassare» dice che conta solo le fatture del periodo (il totale è nel riquadro in alto)",
+        "Dal telefono: cassa, permessi degli utenti, agenda del Centro estetico e del Salone, coda, richieste e nuovo immobile, scadenze del cantiere, scheda dell'ormeggio, agenda settimanale dello Studio medico, fabbisogno delle diete e scheda dell'officina stanno nella larghezza dello schermo",
+        "Menu Acquisti: «Fornitori» resta solo in Anagrafiche",
+        "Corretto: nella cassa del Centro estetico e del Salone la richiesta del PIN per lo sconto oltre il limite non compariva mai",
+        "Corretto: nello Studio medico, scegliendo la prestazione nel nuovo appuntamento la durata non si compilava",
+        "Corretto: in Invio allo SdI (PEC), scegliendo il gestore della PEC i server non si compilavano",
+        "Presentazioni: partite IVA e codici fiscali d'esempio validi e fatture emesse numerate nell'ordine delle date, così l'XML esce da tutte",
+        "Manuale: capitolo 5 «Numeri delle fatture: si prendono con «Emetti»», tasti del PDF, capitolo 3 «Le cose da fare in Home»"
+      ]
+    },
     {
       "versione": "9.4.1",
       "data": "2026-12-04",
@@ -181,26 +212,6 @@
         "Centro estetico (cliente, trattamento, operatrice, macchinario), studio medico (paziente, medico, sede), officina (cliente nell'accettazione e nel veicolo), agenzia (clienti, proprietario, immobile).",
         "In fattura: avviso con i dati che mancano al cliente (indirizzo, CAP, comune, partita IVA o codice fiscale, codice destinatario o PEC) e ✏️ Completa la scheda.",
         "I tasti compaiono solo a chi può modificare quelle schede secondo i permessi."
-      ]
-    },
-    {
-      "versione": "8.8.1",
-      "data": "2026-11-29",
-      "titolo": "Orari di lavoro in un posto solo, avviso al cliente quando sposti un appuntamento, permessi su annulli e costi",
-      "riassunto": [
-        "🕘 Orari di lavoro di tutte le persone in Persone › Orari di lavoro, letti da agende e foglio presenze; le assenze del centro nel calendario ferie e permessi",
-        "📣 Appuntamento spostato: il cliente riceve l'email da solo oppure lo trovi in «Clienti da avvisare» con il WhatsApp pronto e il link per confermare o disdire",
-        "🔐 Permessi nuovi: chi annulla scontrini e fa note di credito, chi vede costi e margini; 🖼️ l'icona sulla barra non sparisce più dopo il blocco dello schermo"
-      ],
-      "voci": [
-        "Collaboratori e dipendenti, Presenze (orari, ferie, permessi) e i permessi per utente estesi a tutti i tipi di lavoro sono ora davvero in ogni licenza e settore: non erano entrati nel pacchetto 8.8 pubblicato. Presenze non si compra più a parte.",
-        "Persone › Dipendenti (anche senza il modulo Collaboratori) con il campo Settore; con gli interventi attivi «Lavora come: Ufficio / segreteria» li tiene fuori dai tecnici.",
-        "Persone › Orari di lavoro: orario settimanale di ognuno con fino a due fasce al giorno e le ore della settimana; per le operatrici è lo stesso orario dell'agenda, per i medici si apre la loro scheda. Il foglio presenze usa questo orario per giorni lavorativi e straordinari.",
-        "Le assenze segnate in Operatrici del centro finiscono nel calendario ferie e permessi (approvate); quelle vecchie vengono spostate lì da sole.",
-        "Appuntamento spostato (altro giorno, ora, operatrice o medico, anche per un'assenza): email automatica al cliente se c'è l'indirizzo e la posta è impostata, altrimenti «Clienti da avvisare» (o «Pazienti») con WhatsApp in un clic, «Avvisato» e «Non serve». L'appuntamento torna prenotato fino alla conferma e il promemoria riparte.",
-        "Permessi per utente: nuove caselle «annulla scontrini e vendite, fa note di credito e annulla lavori» e «vede costi, margini e redditività» (report Costi, Redditività e Tecnici, schede economiche delle commesse, costo degli articoli).",
-        "Presentazioni più complete: fatture d'acquisto con la categoria di costo, contratti di lavoro (uno in scadenza), orari di lavoro e lavori periodici.",
-        "Windows: l'icona con il logo sulla barra delle applicazioni resta anche dopo il blocco e lo sblocco dello schermo."
       ]
     }
   ],
