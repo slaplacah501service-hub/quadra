@@ -1,8 +1,27 @@
 {
-  "versione": "9.4.2",
-  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.4.2/Quadra-Setup-9.4.2.exe",
-  "sha256": "7ad7647e091544563eace2a483fda6735d5d5f36c8d2b7f2f1a85060f1471442",
+  "versione": "9.5",
+  "url": "https://github.com/slaplacah501service-hub/quadra/releases/download/v9.5/Quadra-Setup-9.5.exe",
+  "sha256": "178b432e11c1e8bed85482c5d91e98be58ff864b819fd6a86c27ff8dc312f998",
   "novita": [
+    {
+      "versione": "9.5",
+      "data": "2026-12-06",
+      "titolo": "Un solo menu «Persone»: collaboratori, accessi e permessi nello stesso posto",
+      "riassunto": [
+        "Il menu 👥 Persone ha due colonne: Collaboratori e Accessi e permessi",
+        "Nell'elenco dei collaboratori vedi subito chi entra nel programma e chi no, con «🔑 Crea accesso»",
+        "Utenti, permessi, telefoni senza linea e rete escono dalle Impostazioni"
+      ],
+      "voci": [
+        "Persone › Collaboratori e Persone › Accessi e permessi sono due linguette della stessa pagina; i collaboratori non sono più in Anagrafiche",
+        "Elenco dei collaboratori: nuova colonna «Accesso al programma» (🔑 nome utente, 📱 dal telefono). Per chi non entra ancora «🔑 Crea accesso» apre la sua scheda con la finestra per creare l'utente e i permessi",
+        "Accessi e permessi: «Chi entra nel programma» con il collegamento alla scheda del collaboratore; chi non è un collaboratore (commercialista, socio) compare «senza scheda»",
+        "Rete e Internet ha una pagina sua: accesso dalla rete, QuadraGest per PC e Mac, app per Android e iPhone, sempre raggiungibile e accesso da Internet",
+        "Impostazioni: la colonna «Persone e collegamenti» diventa «Collegamenti» (API e Mexal)",
+        "Presentazioni: gli utenti della demo stanno anche loro in Persone › Accessi e permessi",
+        "Manuale: capitolo «Persone: collaboratori, accessi e permessi» e tutti i percorsi aggiornati"
+      ]
+    },
     {
       "versione": "9.4.2",
       "data": "2026-12-05",
@@ -194,24 +213,6 @@
         "Esporta in Excel: registro IVA vendite e acquisti, scadenzario con giorni di ritardo, corrispettivi giorno per giorno e per aliquota, spese dei mezzi. Da Commercialista, «⬇ Prepara i file Excel» le spunta già.",
         "I dati sanitari si esportano solo con spunta, password e permesso (amministratore o medico con tutte le cartelle): file «RISERVATO» e registro degli accessi. Nella scheda del paziente: ⬇ Esporta i suoi dati.",
         "Anche l'annullamento dell'ultima importazione funziona per le nuove voci."
-      ]
-    },
-    {
-      "versione": "8.9",
-      "data": "2026-11-29",
-      "titolo": "✏️ e ＋ vicino ai campi: correggi o aggiungi clienti, articoli e le altre schede senza lasciare il documento",
-      "riassunto": [
-        "✏️ apre la scheda scelta e ＋ ne crea una nuova in una finestra sopra il documento: «Salva e torna al documento» e il campo si aggiorna da solo",
-        "Su clienti, pazienti, fornitori, articoli (anche nelle righe), collaboratori, mezzi, commesse, contratti, immobili, medici, sedi, operatrici, trattamenti e macchinari",
-        "⚠️ In fattura l'avviso dice cosa manca al cliente per la fattura elettronica, con ✏️ Completa la scheda"
-      ],
-      "voci": [
-        "Accanto a ogni campo che sceglie un'anagrafica: ✏️ (modifica quella scelta) e ＋ (nuova). La scheda si apre sopra il documento, senza cambiare pagina né scheda; quello che avevi già scritto resta.",
-        "Fatture, preventivi, DDT e ordini: cliente e articolo di ogni riga. Correggendo un articolo dalla riga, descrizione e prezzo si aggiornano.",
-        "Interventi (cliente, committente, mezzo, commessa, contratto), contratti di manutenzione, mezzi, commesse, magazzino (movimenti, ordini e bolle dei fornitori), fatture ricevute (commessa e cliente della spesa).",
-        "Centro estetico (cliente, trattamento, operatrice, macchinario), studio medico (paziente, medico, sede), officina (cliente nell'accettazione e nel veicolo), agenzia (clienti, proprietario, immobile).",
-        "In fattura: avviso con i dati che mancano al cliente (indirizzo, CAP, comune, partita IVA o codice fiscale, codice destinatario o PEC) e ✏️ Completa la scheda.",
-        "I tasti compaiono solo a chi può modificare quelle schede secondo i permessi."
       ]
     }
   ],
